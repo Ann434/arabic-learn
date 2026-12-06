@@ -1,0 +1,24 @@
+# Blueprint لنشر الموقع كـ Static Site على Render
+# Docs: https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: arabic-learn
+    runtime: static
+    buildCommand: "python3 scripts/generate_site.py"
+    staticPublishPath: ./arabic-learn
+    envVars:
+      - key: SITE_BASE_URL
+        value: https://arabic-learn.onrender.com
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /css/*
+        name: Cache-Control
+        value: public, max-age=604800
+      - path: /js/*
+        name: Cache-Control
+        value: public, max-age=604800
