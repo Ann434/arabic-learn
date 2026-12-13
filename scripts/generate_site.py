@@ -263,6 +263,9 @@ def build_passage_page(grade: int, passage: dict) -> None:
   </div>
   <h1>{esc(passage['title'])}</h1>
   <p class="no-print">{esc(passage['summary'])}</p>
+  <figure class="passage-hero no-print">
+    <img src="{asset(page_dir, 'images/' + passage.get('image', 'books') + '.svg')}" width="120" height="120" alt="" loading="lazy">
+  </figure>
   {adsense_unit("top", "arabic-top")}
   <div class="toolbar no-print print-actions">
     <button type="button" class="btn btn-primary" data-print data-print-title="{esc(passage['title'])} - {esc(info['name'])}">طباعة أو حفظ PDF</button>
@@ -379,7 +382,14 @@ def build_grade_indexes() -> None:
         passages = PASSAGES[grade]
         grammar = GRAMMAR[grade]
         p_links = "".join(
-            f'<li><a href="qiraa/{esc(p["slug"])}.html">{esc(p["title"])}<span class="meta">{esc(p["summary"])}</span></a></li>'
+            '<li><a class="list-row" href="qiraa/{slug}.html">'
+            '<img class="list-icon" src="{icon}" width="40" height="40" alt="" loading="lazy">'
+            '<span class="list-text"><strong>{title}</strong><span class="meta">{summary}</span></span></a></li>'.format(
+                slug=esc(p["slug"]),
+                icon=asset(page_dir, "images/{}.svg".format(p.get("image", "books"))),
+                title=esc(p["title"]),
+                summary=esc(p["summary"]),
+            )
             for p in passages
         )
         g_links = "".join(
@@ -387,17 +397,22 @@ def build_grade_indexes() -> None:
             for t in grammar
         )
         body = f"""
-<section class="hero">
-  <p class="hero-brand">{esc(info['name'])}</p>
-  <h1>مواد اللغة العربية — فهم مقروء وقواعد</h1>
-  <p>محتوى مناسب تقريبًا لأعمار {esc(info['age'])}: قطع قابلة للتنزيل مع أسئلة، ودروس قواعد وتمارين.</p>
-  <div class="hero-actions">
-    <a class="btn btn-primary" href="qiraa/index.html">قطع الفهم المقروء ({len(passages)})</a>
-    <a class="btn btn-secondary" href="qawaid/index.html">دروس القواعد ({len(grammar)})</a>
+<section class="hero hero-split">
+  <div class="hero-copy">
+    <p class="hero-brand">{esc(info['name'])}</p>
+    <h1>مواد اللغة العربية — فهم مقروء وقواعد</h1>
+    <p>محتوى مناسب تقريبًا لأعمار {esc(info['age'])}: {len(passages)} قطعة متدرجة المستوى مع أسئلة وتنزيل/طباعة، ودروس قواعد وتمارين.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="qiraa/index.html">قطع الفهم المقروء ({len(passages)})</a>
+      <a class="btn btn-secondary" href="qawaid/index.html">دروس القواعد ({len(grammar)})</a>
+    </div>
+  </div>
+  <div class="hero-visual no-print" aria-hidden="true">
+    <img src="{asset(page_dir, f'images/grade-{grade}.svg')}" width="160" height="160" alt="">
   </div>
 </section>
 <section class="section">
-  <h2 class="section-title">أحدث القطع</h2>
+  <h2 class="section-title">قطع الفهم المقروء</h2>
   <ul class="list-links">{p_links}</ul>
 </section>
 <section class="section">
@@ -450,14 +465,30 @@ def build_grade_indexes() -> None:
         )
         # fix qiraa links in grade page used absolute to qiraa/ — for qiraa index need local
         p_links_local = "".join(
-            f'<li><a href="{esc(p["slug"])}.html">{esc(p["title"])}<span class="meta">{esc(p["summary"])}</span></a></li>'
+            '<li><a class="list-row" href="{slug}.html">'
+            '<img class="list-icon" src="{icon}" width="40" height="40" alt="" loading="lazy">'
+            '<span class="list-text"><strong>{title}</strong><span class="meta">{summary}</span></span></a></li>'.format(
+                slug=esc(p["slug"]),
+                icon=asset(qdir, "images/{}.svg".format(p.get("image", "books"))),
+                title=esc(p["title"]),
+                summary=esc(p["summary"]),
+            )
             for p in passages
         )
         # rewrite qiraa index with local links
+        level_notes = {
+            1: "جمل قصيرة جدًا وكلمات حسّية وأسئلة مباشرة من النص.",
+            2: "فقرات أوضح قليلًا مع سبب بسيط ونتيجة.",
+            3: "نصوص أطول تربط الأحداث بالقيم وتطلب تفسيرًا أوليًا.",
+            4: "وصف أغنى ومفردات أوسع وأسئلة استدلال خفيفة.",
+            5: "نصوص متعددة الفقرات مع تحليل وتمييز رأي/خبر.",
+            6: "كثافة أعلى: نقد، رمز، تقرير، ومسؤولية رقمية/اجتماعية.",
+        }
         body_q = f"""
 <section class="article">
   <h1>فهم مقروء — {esc(info['name'])}</h1>
-  <p>اختر قطعة، درّب الفهم عبر الأسئلة، ثم نزّل ورقة العمل HTML للاستخدام دون اتصال.</p>
+  <p>اختر قطعة، درّب الفهم عبر الأسئلة، ثم نزّل ورقة العمل أو اطبعها/احفظها PDF.</p>
+  <p class="print-hint no-print"><strong>مستوى هذا الصف:</strong> {esc(level_notes[grade])}</p>
   <ul class="list-links">{p_links_local}</ul>
 </section>
 """
@@ -505,38 +536,44 @@ def build_home_and_static() -> None:
     page_dir = ROOT
     cards = "".join(
         f"""
-        <article class="card">
+        <article class="card card-visual">
           <a class="card-link" href="grades/{g}/index.html">
+            <img class="card-icon" src="images/grade-{g}.svg" width="72" height="72" alt="" loading="lazy">
             <span class="badge">{esc(info['age'])}</span>
             <h2>{esc(info['name'])}</h2>
-            <p>{len(PASSAGES[g])} قطع فهم مقروء · {len(GRAMMAR[g])} دروس قواعد</p>
+            <p>{len(PASSAGES[g])} قطعة فهم مقروء · {len(GRAMMAR[g])} دروس قواعد</p>
           </a>
         </article>"""
         for g, info in GRADES.items()
     )
     body = f"""
-<section class="hero">
-  <p class="hero-brand">{esc(SITE['name'])}</p>
-  <h1>{esc(SITE['tagline'])}</h1>
-  <p>{esc(SITE['description'])}</p>
-  <div class="hero-actions">
-    <a class="btn btn-primary" href="grades.html">ابدأ حسب الصف</a>
-    <a class="btn btn-secondary" href="grades/1/qiraa/index.html">أول قطعة فهم مقروء</a>
+<section class="hero hero-split">
+  <div class="hero-copy">
+    <p class="hero-brand">{esc(SITE['name'])}</p>
+    <h1>{esc(SITE['tagline'])}</h1>
+    <p>{esc(SITE['description'])}</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="grades.html">ابدأ حسب الصف</a>
+      <a class="btn btn-secondary" href="grades/1/qiraa/index.html">أول قطعة فهم مقروء</a>
+    </div>
+  </div>
+  <div class="hero-visual no-print" aria-hidden="true">
+    <img src="images/hero.svg" width="800" height="420" alt="">
   </div>
 </section>
 {adsense_unit("top", "arabic-top")}
 <section class="section">
   <h2 class="section-title">اختر صفك</h2>
-  <p class="section-lead">كل صف يحتوي قطعًا قابلة للتنزيل مع أسئلة، ودروس قواعد مستقلة.</p>
+  <p class="section-lead">كل صف فيه ٥٠ قطعة متدرجة المستوى، مع أسئلة وتنزيل/طباعة، ودروس قواعد مستقلة.</p>
   <div class="grid">{cards}</div>
 </section>
 <section class="section">
   <h2 class="section-title">ماذا ستجد؟</h2>
   <div class="grid grid-2">
-    <article class="card"><h3>فهم مقروء</h3><p>نصوص مناسبة للمرحلة مع أسئلة اختيار من متعدد وأسئلة تحريرية، وزر تنزيل لورقة HTML جاهزة للطباعة.</p></article>
-    <article class="card"><h3>قواعد اللغة</h3><p>دروس مبسطة من الحروف والجمل إلى النواسخ والأساليب، مع أمثلة وتمارين.</p></article>
-    <article class="card"><h3>تنظيم حسب الصف</h3><p>تصفح سهل من الصف الأول حتى السادس دون تشتيت.</p></article>
-    <article class="card"><h3>جاهز لمحركات البحث</h3><p>عناوين ووصف وبيانات منظمة وخريطة موقع وrobots لتسهيل ظهور المحتوى في جوجل.</p></article>
+    <article class="card card-visual"><img class="card-icon" src="images/qiraa.svg" width="64" height="64" alt=""><h3>فهم مقروء</h3><p>٣٠٠ قطعة متدرجة من الصف الأول إلى السادس مع أسئلة اختيار وتحريرية، وتنزيل أو طباعة PDF.</p></article>
+    <article class="card card-visual"><img class="card-icon" src="images/qawaid.svg" width="64" height="64" alt=""><h3>قواعد اللغة</h3><p>دروس مبسطة من الحروف والجمل إلى النواسخ والأساليب، مع أمثلة وتمارين.</p></article>
+    <article class="card card-visual"><img class="card-icon" src="images/school.svg" width="64" height="64" alt=""><h3>تنظيم حسب الصف</h3><p>تصفح سهل من الصف الأول حتى السادس بمستوى لغوي يناسب كل مرحلة.</p></article>
+    <article class="card card-visual"><img class="card-icon" src="images/write.svg" width="64" height="64" alt=""><h3>جاهز لمحركات البحث</h3><p>عناوين ووصف وبيانات منظمة وخريطة موقع وrobots لتسهيل الظهور في جوجل.</p></article>
   </div>
 </section>
 """

@@ -114,6 +114,53 @@ img { max-width: 100%; height: auto; }
   padding: 2.75rem 0 2rem;
   animation: rise 0.7s ease-out both;
 }
+.hero-split {
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+  grid-template-columns: 1.2fr 0.8fr;
+}
+.hero-visual img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  animation: rise 0.9s ease-out 0.1s both;
+}
+.card-visual .card-icon,
+.list-icon {
+  display: block;
+  margin-bottom: 0.65rem;
+  border-radius: 16px;
+}
+.list-row {
+  display: flex !important;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+.list-icon {
+  flex: 0 0 auto;
+  margin: 0;
+  width: 40px;
+  height: 40px;
+}
+.list-text {
+  display: block;
+}
+.passage-hero {
+  margin: 0 0 1rem;
+}
+.passage-hero img {
+  width: 96px;
+  height: 96px;
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+}
+@media (max-width: 760px) {
+  .hero-split {
+    grid-template-columns: 1fr;
+  }
+}
 .hero-brand {
   font-family: var(--font-display);
   font-size: clamp(2rem, 5vw, 3rem);

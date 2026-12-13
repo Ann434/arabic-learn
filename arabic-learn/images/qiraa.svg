@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="فهم مقروء">
+  <rect width="120" height="120" rx="28" fill="#fff3e0"/>
+  <path d="M28 30h40c10 0 18 8 18 18v52c-10-6-20-6-30 0V44H28V30zm48 0h30v12H86v48c-8-5-16-6-24-4V30z" fill="#c47a12"/>
+</svg>

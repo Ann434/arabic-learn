@@ -2,781 +2,2221 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://arabic-learn.onrender.com/index.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/about.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/sitemap.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/1/index.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/1/qiraa/index.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/1/qawaid/index.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/qitati-alsaghira.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/alsadiq-01.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/yawm-fi-almadrasa.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/ummi-02.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/alshams-walwarda.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/almadrasa-03.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/jaddi-alhanoun.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/qitta-kalb-04.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/almatar-aljameel.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/yawm-matar-05.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/sadiqi-ahmad.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/hadiqa-06.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/fi-alhadiqa.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/kitab-07.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/kitabi-aljadeed.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/iftar-08.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/aliftar-alssihi.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/alam-09.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/alam-biladi.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/jadd-10.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/nahla-11.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/fusul-12.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/maa-13.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/asnan-14.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/taawun-15.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/rihla-16.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/saa-17.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/qamar-18.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/risala-19.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/suq-20.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/riyada-21.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/sidq-22.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/maktaba-23.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/nakhla-24.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/hasoub-25.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/aila-26.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/tair-27.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/khubz-28.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/muallim-29.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/ishara-30.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/shatla-31.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/eid-32.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/tabib-33.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/darraja-34.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/bahr-35.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/ghaima-36.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/qalam-37.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/jar-38.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/hidha-39.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/fallah-40.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/qitar-41.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/mathaf-42.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/qissa-43.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/yadayn-44.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/najjar-45.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/haddad-46.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/khayata-47.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/itfa-48.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/barid-49.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/1/qiraa/nazafa-50.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/1/qawaid/alhuruf.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/1/qawaid/alharakat.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/1/qawaid/almudud.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/1/qawaid/ism-fiil.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/1/qawaid/mufrad-jam.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/1/qawaid/taa.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/1/qawaid/shamsiya-qamariya.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/1/qawaid/istifham.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/2/index.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/2/qiraa/index.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/2/qawaid/index.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/alnahla-alnashita.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/alsadiq-01.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/risala-ila-sadiqi.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/ummi-02.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/fusul-alsana.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/almadrasa-03.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/almaktaba-alsaghira.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/qitta-kalb-04.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/alma-niaa.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/yawm-matar-05.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/rihla-ila-almazraa.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/hadiqa-06.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/alsaa-walwaqt.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/kitab-07.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/alasnan-alnazifa.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/iftar-08.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/alqamar-fi-allail.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/alam-09.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/altaawun-fi-alsaff.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/jadd-10.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/nahla-11.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/fusul-12.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/maa-13.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/asnan-14.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/taawun-15.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/rihla-16.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/saa-17.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/qamar-18.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/risala-19.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/suq-20.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/riyada-21.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/sidq-22.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/maktaba-23.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/nakhla-24.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/hasoub-25.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/aila-26.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/tair-27.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/khubz-28.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/muallim-29.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/ishara-30.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/shatla-31.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/eid-32.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/tabib-33.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/darraja-34.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/bahr-35.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/ghaima-36.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/qalam-37.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/jar-38.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/hidha-39.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/fallah-40.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/qitar-41.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/mathaf-42.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/qissa-43.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/yadayn-44.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/najjar-45.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/haddad-46.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/khayata-47.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/itfa-48.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/barid-49.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/2/qiraa/nazafa-50.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/2/qawaid/jumla-ismiya.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/2/qawaid/jumla-fiiliya.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/2/qawaid/mudhakkar-muannath.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/2/qawaid/damaair.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/2/qawaid/huruf-jarr.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/2/qawaid/nakira-marifa.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/2/qawaid/faail.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/2/qawaid/sifat.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/3/index.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/3/qiraa/index.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/3/qawaid/index.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/assayyad-walbahr.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/alsadiq-01.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/jihaz-alhasoub.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/ummi-02.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/alnakhla-alarabiya.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/almadrasa-03.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/risalat-itithar.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/qitta-kalb-04.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/alghaba-walhaya.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/yawm-matar-05.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/batal-saghir.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/hadiqa-06.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/alriyada-mufida.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/kitab-07.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/almathaf-almadrasi.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/iftar-08.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/alsidq-yunji.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/alam-09.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/hadiqat-ummi.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/jadd-10.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/nahla-11.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/fusul-12.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/maa-13.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/asnan-14.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/taawun-15.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/rihla-16.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/saa-17.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/qamar-18.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/risala-19.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/suq-20.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/riyada-21.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/sidq-22.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/maktaba-23.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/nakhla-24.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/hasoub-25.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/aila-26.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/tair-27.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/khubz-28.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/muallim-29.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/ishara-30.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/shatla-31.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/eid-32.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/tabib-33.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/darraja-34.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/bahr-35.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/ghaima-36.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/qalam-37.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/jar-38.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/hidha-39.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/fallah-40.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/qitar-41.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/mathaf-42.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/qissa-43.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/yadayn-44.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/najjar-45.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/haddad-46.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/khayata-47.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/itfa-48.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/barid-49.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/3/qiraa/nazafa-50.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/3/qawaid/mubtada-khabar.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/3/qawaid/anwaa-alkhabar.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/3/qawaid/azmina.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/3/qawaid/naib-faail.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/3/qawaid/mafoul-bih.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/3/qawaid/sifa-mawsuf.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/3/qawaid/atf.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/3/qawaid/hamza-awwal.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/4/index.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/4/qiraa/index.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/4/qawaid/index.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/madinat-alhirafiyyin.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/alsadiq-01.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/alsalama-almururiya.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/ummi-02.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/ikhtiraa-basit.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/almadrasa-03.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/risala-ila-almajala.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/qitta-kalb-04.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/altaqa-walnour.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/yawm-matar-05.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/yawm-maa-jadati.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/hadiqa-06.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/altajriba-alilmiya.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/kitab-07.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/huquq-alzameel.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/iftar-08.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/risalat-shukr.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/alam-09.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/alsahra-walwaha.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/jadd-10.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/nahla-11.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/fusul-12.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/maa-13.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/asnan-14.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/taawun-15.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/rihla-16.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/saa-17.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/qamar-18.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/risala-19.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/suq-20.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/riyada-21.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/sidq-22.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/maktaba-23.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/nakhla-24.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/hasoub-25.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/aila-26.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/tair-27.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/khubz-28.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/muallim-29.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/ishara-30.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/shatla-31.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/eid-32.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/tabib-33.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/darraja-34.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/bahr-35.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/ghaima-36.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/qalam-37.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/jar-38.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/hidha-39.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/fallah-40.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/qitar-41.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/mathaf-42.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/qissa-43.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/yadayn-44.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/najjar-45.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/haddad-46.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/khayata-47.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/itfa-48.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/barid-49.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/4/qiraa/nazafa-50.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/4/qawaid/kana.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/4/qawaid/inna.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/4/qawaid/lazim-mutaaddi.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/4/qawaid/zarf.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/4/qawaid/tamyiz.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/4/qawaid/alif-layyina.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/4/qawaid/adad.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/4/qawaid/nafyi.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/5/index.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/5/qiraa/index.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/5/qawaid/index.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/almaktaba-alwataniya.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/alsadiq-01.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/altaghayyur-almunakhi.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/ummi-02.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/khitab-idhai.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/almadrasa-03.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/rihla-istikshafiya.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/qitta-kalb-04.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/alsahafa-alsaffiya.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/yawm-matar-05.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/alghidha-almutawazin.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/hadiqa-06.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/qissat-alikhtiraa.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/kitab-07.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/idarat-alkhilaf.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/iftar-08.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/risala-ila-alumda.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/alam-09.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/alfada-walqamar.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/jadd-10.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/nahla-11.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/fusul-12.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/maa-13.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/asnan-14.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/taawun-15.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/rihla-16.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/saa-17.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/qamar-18.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/risala-19.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/suq-20.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/riyada-21.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/sidq-22.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/maktaba-23.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/nakhla-24.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/hasoub-25.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/aila-26.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/tair-27.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/khubz-28.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/muallim-29.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/ishara-30.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/shatla-31.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/eid-32.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/tabib-33.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/darraja-34.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/bahr-35.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/ghaima-36.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/qalam-37.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/jar-38.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/hidha-39.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/fallah-40.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/qitar-41.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/mathaf-42.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/qissa-43.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/yadayn-44.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/najjar-45.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/haddad-46.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/khayata-47.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/itfa-48.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/barid-49.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/5/qiraa/nazafa-50.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/5/qawaid/suwar-alfaail.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/5/qawaid/anwaa-almubtada.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/5/qawaid/naat.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/5/qawaid/badal.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/5/qawaid/atf-tawkeed.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/5/qawaid/irab-mudari.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/5/qawaid/hamza-mutawassita.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/5/qawaid/khabari-inshai.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/6/index.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/6/qiraa/index.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/6/qawaid/index.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/almuwatana-alraqamiya.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/alsadiq-01.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/tahlil-ilan.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/ummi-02.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/alnafidha.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/almadrasa-03.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/taqrir-tajriba.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/qitta-kalb-04.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/huquq-alinsan.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/yawm-matar-05.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/sabah-almadrasa.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/hadiqa-06.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/riyadat-alaamal.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/kitab-07.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/tahqiq-sahafi.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/iftar-08.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/altasamuh.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/alam-09.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/mustaqbal-almihna.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/jadd-10.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/nahla-11.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/fusul-12.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/maa-13.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/asnan-14.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/taawun-15.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/rihla-16.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/saa-17.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/qamar-18.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/risala-19.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/suq-20.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/riyada-21.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/sidq-22.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/maktaba-23.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/nakhla-24.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/hasoub-25.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/aila-26.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/tair-27.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/khubz-28.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/muallim-29.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/ishara-30.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/shatla-31.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/eid-32.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/tabib-33.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/darraja-34.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/bahr-35.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/ghaima-36.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/qalam-37.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/jar-38.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/hidha-39.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/fallah-40.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/qitar-41.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/mathaf-42.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/qissa-43.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/yadayn-44.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/najjar-45.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/haddad-46.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/khayata-47.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/itfa-48.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/barid-49.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arabic-learn.onrender.com/grades/6/qiraa/nazafa-50.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/6/qawaid/irab-bina.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/6/qawaid/mamnou.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/6/qawaid/mafoul-ajl-mutlaq.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/6/qawaid/haal.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/6/qawaid/shart.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/6/qawaid/adad-murakkab.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/6/qawaid/tashbih.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://arabic-learn.onrender.com/grades/6/qawaid/hamza-mutatarrafa.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
