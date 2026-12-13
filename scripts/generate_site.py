@@ -694,7 +694,6 @@ def build_home_and_static() -> None:
     <article class="card card-visual"><img class="card-icon" src="images/qiraa.svg" width="64" height="64" alt=""><h3>فهم مقروء</h3><p>٣٠٠ قطعة متدرجة؛ مجاني للتجربة ثم اشتراك PayPal لفتح الباقي مع الطباعة والتنزيل.</p></article>
     <article class="card card-visual"><img class="card-icon" src="images/qawaid.svg" width="64" height="64" alt=""><h3>قواعد اللغة</h3><p>دروس مبسطة من الحروف والجمل إلى النواسخ والأساليب، مع أمثلة وتمارين.</p></article>
     <article class="card card-visual"><img class="card-icon" src="images/school.svg" width="64" height="64" alt=""><h3>تنظيم حسب الصف</h3><p>تصفح سهل من الصف الأول حتى السادس بمستوى لغوي يناسب كل مرحلة.</p></article>
-    <article class="card card-visual"><img class="card-icon" src="images/write.svg" width="64" height="64" alt=""><h3>جاهز لمحركات البحث</h3><p>عناوين ووصف وبيانات منظمة وخريطة موقع وrobots لتسهيل الظهور في جوجل.</p></article>
   </div>
 </section>
 """
@@ -742,7 +741,6 @@ def build_home_and_static() -> None:
   <h2>مبادئ التصميم</h2>
   <ul>
     <li>تنزيل القطع يتم من المتصفح كملف HTML.</li>
-    <li>تهيئة SEO: عناوين، وصف، canonical، بيانات JSON-LD، sitemap.xml وrobots.txt.</li>
   </ul>
   <h2>الاشتراك والدفع</h2>
   <p>طريقة الدفع الوحيدة: تحويل/دفع <strong>PayPal</strong> إلى <strong>{PAYPAL_EMAIL}</strong>. بعد الدفع تُرسل كلمة مرور واحدة بالبريد لفتح المحتوى المدفوع.</p>
