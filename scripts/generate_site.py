@@ -21,8 +21,8 @@ SITE_BASE_URL = os.environ.get("SITE_BASE_URL", "https://arabic-learn.onrender.c
 # Freemium بدون قاعدة بيانات
 FREE_PASSAGES_PER_GRADE = 10
 PAYPAL_EMAIL = "anas@zmnsoft.net"
-PAYPAL_AMOUNT = "29"
-PAYPAL_CURRENCY = "ILS"
+PAYPAL_AMOUNT = "5"
+PAYPAL_CURRENCY = "USD"
 PASSWORD_FILE = REPO_ROOT / "secrets" / "member-password.txt"
 
 
