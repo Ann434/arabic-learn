@@ -150,6 +150,45 @@ img { max-width: 100%; height: auto; }
 .passage-hero {
   margin: 0 0 1rem;
 }
+.premium-gate {
+  border: 2px dashed var(--accent);
+  background: var(--accent-soft);
+}
+.price-box {
+  margin: 1.25rem 0;
+  padding: 1.25rem;
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, #f7fbf9, #eef7f4);
+  border: 1px solid var(--line);
+}
+.price-amount {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--brand-dark);
+  margin: 0 0 0.5rem;
+}
+.unlock-form {
+  display: grid;
+  gap: 0.55rem;
+  max-width: 28rem;
+  margin: 1rem 0 1.5rem;
+}
+.unlock-form input {
+  font: inherit;
+  padding: 0.65rem 0.8rem;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+}
+.form-msg {
+  min-height: 1.4em;
+  margin: 0;
+}
+.form-msg.ok { color: var(--ok); }
+.form-msg.err { color: var(--warn); }
+body.premium-locked #premium-content[hidden] {
+  display: none !important;
+}
+
 .passage-hero img {
   width: 96px;
   height: 96px;

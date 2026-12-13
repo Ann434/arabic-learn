@@ -9,6 +9,9 @@ services:
     envVars:
       - key: SITE_BASE_URL
         value: https://arabic-learn.onrender.com
+      # عيّن القيمة من لوحة Render (Environment) ولا تضعها في Git
+      - key: MEMBER_PASSWORD
+        sync: false
     headers:
       - path: /*
         name: X-Content-Type-Options

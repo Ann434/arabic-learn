@@ -2,24 +2,96 @@
 """توليد موقع تعليم العربية HTML ثابت بالكامل."""
 from __future__ import annotations
 
+import hashlib
 import json
 import os
+import re
 from datetime import date
 from pathlib import Path
 
 from content_data import GRADES, GRAMMAR, PASSAGES, SITE
 
-ROOT = Path(__file__).resolve().parents[1] / "arabic-learn"
+REPO_ROOT = Path(__file__).resolve().parents[1]
+ROOT = REPO_ROOT / "arabic-learn"
 BASE = ""  # مسارات نسبية
 TODAY = date.today().isoformat()
 # استخدم SITE_BASE_URL عند النشر (Render) حتى تكون روابط canonical/sitemap مطلقة
 SITE_BASE_URL = os.environ.get("SITE_BASE_URL", "https://arabic-learn.onrender.com").rstrip("/")
+
+# Freemium بدون قاعدة بيانات
+FREE_PASSAGES_PER_GRADE = 10
+PAYPAL_EMAIL = "anas@zmnsoft.net"
+PAYPAL_AMOUNT = "29"
+PAYPAL_CURRENCY = "ILS"
+PASSWORD_FILE = REPO_ROOT / "secrets" / "member-password.txt"
 
 
 def abs_url(path: str) -> str:
     if not path.startswith("/"):
         path = "/" + path
     return f"{SITE_BASE_URL}{path}"
+
+
+def load_member_password() -> str:
+    env_pw = os.environ.get("MEMBER_PASSWORD", "").strip()
+    if env_pw:
+        return env_pw
+    example = REPO_ROOT / "secrets" / "member-password.txt.example"
+    if PASSWORD_FILE.exists():
+        line = PASSWORD_FILE.read_text(encoding="utf-8").strip().splitlines()[0].strip()
+        if line:
+            return line
+    if example.exists():
+        return example.read_text(encoding="utf-8").strip().splitlines()[0].strip()
+    return "ArabicLearn2026"
+
+
+def password_sha256() -> str:
+    return hashlib.sha256(load_member_password().encode("utf-8")).hexdigest()
+
+
+def passage_index(passage: dict) -> int:
+    m = re.search(r"-(\d+)$", passage.get("slug", ""))
+    return int(m.group(1)) if m else 999
+
+
+def is_free_passage(passage: dict) -> bool:
+    return passage_index(passage) <= FREE_PASSAGES_PER_GRADE
+
+
+def premium_config_script() -> str:
+    return (
+        "<script>window.ARABIC_PREMIUM="
+        + json.dumps(
+            {
+                "passwordHash": password_sha256(),
+                "paypalEmail": PAYPAL_EMAIL,
+                "amount": PAYPAL_AMOUNT,
+                "currency": PAYPAL_CURRENCY,
+                "freePerGrade": FREE_PASSAGES_PER_GRADE,
+            },
+            ensure_ascii=False,
+        )
+        + ";</script>"
+    )
+
+
+def paypal_pay_url() -> str:
+    # زر دفع PayPal بسيط (تحويل/شراء) إلى البريد المحدد فقط
+    from urllib.parse import urlencode
+
+    q = urlencode(
+        {
+            "cmd": "_xclick",
+            "business": PAYPAL_EMAIL,
+            "item_name": "اشتراك تعليم العربية — فتح المحتوى المدفوع",
+            "amount": PAYPAL_AMOUNT,
+            "currency_code": PAYPAL_CURRENCY,
+            "no_shipping": "1",
+            "lc": "ar_EG",
+        }
+    )
+    return f"https://www.paypal.com/cgi-bin/webscr?{q}"
 
 # Google AdSense — استبدل/أضف وحدات جديدة هنا عند توفرها
 ADSENSE_CLIENT = "ca-pub-4458870831293772"
@@ -86,12 +158,16 @@ def layout(
     breadcrumbs: list[tuple[str, str]] | None = None,
     json_ld: dict | None = None,
     extra_head: str = "",
+    body_class: str = "",
 ) -> str:
     css = asset(page_dir, "css/style.css")
     js = asset(page_dir, "js/site.js")
+    premium_js = asset(page_dir, "js/premium.js")
     home = asset(page_dir, "index.html")
     about = asset(page_dir, "about.html")
     grades_hub = asset(page_dir, "grades.html")
+    pricing = asset(page_dir, "pricing.html")
+    unlock = asset(page_dir, "unlock.html")
     sitemap_page = asset(page_dir, "sitemap.html")
 
     crumbs_html = ""
@@ -145,7 +221,7 @@ def layout(
 </script>
 {extra_head}
 </head>
-<body>
+<body class="{esc(body_class)}">
 <a class="visually-hidden" href="#main">تخطي إلى المحتوى</a>
 <header class="site-header">
   <div class="wrap">
@@ -154,6 +230,8 @@ def layout(
       <ul class="nav">
         <li><a href="{home}">الرئيسية</a></li>
         <li><a href="{grades_hub}">الصفوف</a></li>
+        <li><a href="{pricing}">الاشتراك</a></li>
+        <li><a href="{unlock}">فتح المحتوى</a></li>
         <li><a href="{about}">عن الموقع</a></li>
         <li><a href="{sitemap_page}">خريطة الموقع</a></li>
       </ul>
@@ -174,6 +252,8 @@ def layout(
       <h2>تصفح</h2>
       <ul>
         <li><a href="{grades_hub}">كل الصفوف</a></li>
+        <li><a href="{pricing}">الاشتراك / PayPal</a></li>
+        <li><a href="{unlock}">إدخال كلمة المرور</a></li>
         <li><a href="{about}">عن الموقع</a></li>
         <li><a href="{sitemap_page}">خريطة الموقع</a></li>
       </ul>
@@ -187,6 +267,8 @@ def layout(
     <p class="footer-note">© {TODAY[:4]} {esc(SITE['name'])} — محتوى تعليمي للاستخدام المدرسي والمنزلي. حدّثت الصفحات بتاريخ {TODAY}.</p>
   </div>
 </footer>
+{premium_config_script()}
+<script src="{premium_js}" defer></script>
 <script src="{js}" defer></script>
 </body>
 </html>
@@ -255,18 +337,38 @@ def build_passage_page(grade: int, passage: dict) -> None:
     paras = "".join(f"<p>{esc(p)}</p>" for p in passage["text"])
     panel = f"p-{grade}-{passage['slug']}"
     download_id = f"dl-{panel}"
-    body = f"""
-<section class="article">
-  <div class="meta-row">
-    <span class="badge">{esc(info['name'])}</span>
-    <span class="badge badge-accent">فهم مقروء</span>
+    free = is_free_passage(passage)
+    pricing = asset(page_dir, "pricing.html")
+    unlock = asset(page_dir, "unlock.html")
+    request_access = asset(page_dir, "request-access.html")
+    access_badge = (
+        '<span class="badge">مجاني</span>'
+        if free
+        else '<span class="badge badge-accent">مدفوع</span>'
+    )
+    gate = ""
+    body_class = ""
+    content_hidden = ""
+    if not free:
+        body_class = "premium-locked"
+        content_hidden = " hidden"
+        gate = f"""
+<section id="premium-gate" class="article premium-gate no-print">
+  <h2>هذه القطعة ضمن الاشتراك</h2>
+  <p>المتاح مجانًا: أول {FREE_PASSAGES_PER_GRADE} قطع لكل صف. لفتح بقية القطع ادفع عبر <strong>PayPal فقط</strong> إلى <strong>{PAYPAL_EMAIL}</strong> ثم استلم كلمة المرور بالبريد.</p>
+  <div class="hero-actions">
+    <a class="btn btn-primary" href="{pricing}">الدفع عبر PayPal</a>
+    <a class="btn btn-secondary" href="{request_access}">طلب كلمة المرور بعد الدفع</a>
+    <a class="btn btn-accent" href="{unlock}">عندي كلمة المرور</a>
   </div>
-  <h1>{esc(passage['title'])}</h1>
-  <p class="no-print">{esc(passage['summary'])}</p>
+</section>
+"""
+    main_content = f"""
+<div id="premium-content"{content_hidden}>
   <figure class="passage-hero no-print">
     <img src="{asset(page_dir, 'images/' + passage.get('image', 'books') + '.svg')}" width="120" height="120" alt="" loading="lazy">
   </figure>
-  {adsense_unit("top", "arabic-top")}
+  {adsense_unit("top", "arabic-top") if free else ""}
   <div class="toolbar no-print print-actions">
     <button type="button" class="btn btn-primary" data-print data-print-title="{esc(passage['title'])} - {esc(info['name'])}">طباعة أو حفظ PDF</button>
     <button type="button" class="btn btn-secondary" data-print data-print-answers data-print-title="{esc(passage['title'])} - إجابات - {esc(info['name'])}">طباعة مع الإجابات</button>
@@ -277,10 +379,23 @@ def build_passage_page(grade: int, passage: dict) -> None:
   <div id="{download_id}" class="print-sheet">
     <p class="print-only print-sheet-meta">{esc(info['name'])} — فهم مقروء</p>
     <div class="passage" aria-label="نص القطعة">{paras}</div>
-    {adsense_unit("middle", "arabic-middle")}
+    {adsense_unit("middle", "arabic-middle") if free else ""}
     {render_questions(passage['questions'], panel)}
   </div>
-  {adsense_unit("bottom", "arabic-bottom")}
+  {adsense_unit("bottom", "arabic-bottom") if free else ""}
+</div>
+"""
+    body = f"""
+<section class="article">
+  <div class="meta-row">
+    <span class="badge">{esc(info['name'])}</span>
+    <span class="badge badge-accent">فهم مقروء</span>
+    {access_badge}
+  </div>
+  <h1>{esc(passage['title'])}</h1>
+  <p class="no-print">{esc(passage['summary'])}</p>
+  {gate}
+  {main_content}
 </section>
 """
     html = layout(
@@ -301,6 +416,8 @@ def build_passage_page(grade: int, passage: dict) -> None:
             "learningResourceType": "Reading comprehension",
             "inLanguage": "ar",
         },
+        body_class=body_class,
+        extra_head="" if free else '<meta name="robots" content="noindex,follow">',
     )
     write(path, html)
 
@@ -384,11 +501,13 @@ def build_grade_indexes() -> None:
         p_links = "".join(
             '<li><a class="list-row" href="qiraa/{slug}.html">'
             '<img class="list-icon" src="{icon}" width="40" height="40" alt="" loading="lazy">'
-            '<span class="list-text"><strong>{title}</strong><span class="meta">{summary}</span></span></a></li>'.format(
+            '<span class="list-text"><strong>{title}</strong> {badge}'
+            '<span class="meta">{summary}</span></span></a></li>'.format(
                 slug=esc(p["slug"]),
                 icon=asset(page_dir, "images/{}.svg".format(p.get("image", "books"))),
                 title=esc(p["title"]),
                 summary=esc(p["summary"]),
+                badge='<span class="badge">مجاني</span>' if is_free_passage(p) else '<span class="badge badge-accent">مدفوع</span>',
             )
             for p in passages
         )
@@ -467,11 +586,13 @@ def build_grade_indexes() -> None:
         p_links_local = "".join(
             '<li><a class="list-row" href="{slug}.html">'
             '<img class="list-icon" src="{icon}" width="40" height="40" alt="" loading="lazy">'
-            '<span class="list-text"><strong>{title}</strong><span class="meta">{summary}</span></span></a></li>'.format(
+            '<span class="list-text"><strong>{title}</strong> {badge}'
+            '<span class="meta">{summary}</span></span></a></li>'.format(
                 slug=esc(p["slug"]),
                 icon=asset(qdir, "images/{}.svg".format(p.get("image", "books"))),
                 title=esc(p["title"]),
                 summary=esc(p["summary"]),
+                badge='<span class="badge">مجاني</span>' if is_free_passage(p) else '<span class="badge badge-accent">مدفوع</span>',
             )
             for p in passages
         )
@@ -564,13 +685,13 @@ def build_home_and_static() -> None:
 {adsense_unit("top", "arabic-top")}
 <section class="section">
   <h2 class="section-title">اختر صفك</h2>
-  <p class="section-lead">كل صف فيه ٥٠ قطعة متدرجة المستوى، مع أسئلة وتنزيل/طباعة، ودروس قواعد مستقلة.</p>
+  <p class="section-lead">كل صف فيه ٥٠ قطعة: أول {FREE_PASSAGES_PER_GRADE} مجانية، والباقي باشتراك عبر PayPal فقط. القواعد متاحة للتصفح.</p>
   <div class="grid">{cards}</div>
 </section>
 <section class="section">
   <h2 class="section-title">ماذا ستجد؟</h2>
   <div class="grid grid-2">
-    <article class="card card-visual"><img class="card-icon" src="images/qiraa.svg" width="64" height="64" alt=""><h3>فهم مقروء</h3><p>٣٠٠ قطعة متدرجة من الصف الأول إلى السادس مع أسئلة اختيار وتحريرية، وتنزيل أو طباعة PDF.</p></article>
+    <article class="card card-visual"><img class="card-icon" src="images/qiraa.svg" width="64" height="64" alt=""><h3>فهم مقروء</h3><p>٣٠٠ قطعة متدرجة؛ مجاني للتجربة ثم اشتراك PayPal لفتح الباقي مع الطباعة والتنزيل.</p></article>
     <article class="card card-visual"><img class="card-icon" src="images/qawaid.svg" width="64" height="64" alt=""><h3>قواعد اللغة</h3><p>دروس مبسطة من الحروف والجمل إلى النواسخ والأساليب، مع أمثلة وتمارين.</p></article>
     <article class="card card-visual"><img class="card-icon" src="images/school.svg" width="64" height="64" alt=""><h3>تنظيم حسب الصف</h3><p>تصفح سهل من الصف الأول حتى السادس بمستوى لغوي يناسب كل مرحلة.</p></article>
     <article class="card card-visual"><img class="card-icon" src="images/write.svg" width="64" height="64" alt=""><h3>جاهز لمحركات البحث</h3><p>عناوين ووصف وبيانات منظمة وخريطة موقع وrobots لتسهيل الظهور في جوجل.</p></article>
@@ -625,8 +746,10 @@ def build_home_and_static() -> None:
     <li>تنزيل القطع يتم محليًا من المتصفح كملف HTML.</li>
     <li>تهيئة SEO: عناوين، وصف، canonical، بيانات JSON-LD، sitemap.xml وrobots.txt.</li>
   </ul>
+  <h2>الاشتراك والدفع</h2>
+  <p>طريقة الدفع الوحيدة: تحويل/دفع <strong>PayPal</strong> إلى <strong>{PAYPAL_EMAIL}</strong>. بعد الدفع تُرسل كلمة مرور واحدة بالبريد لفتح المحتوى المدفوع. لا توجد قاعدة بيانات للحسابات.</p>
   <h2>الإعلانات</h2>
-  <p>قد يعرض الموقع إعلانات عبر Google AdSense للمساعدة في استمراره. الإعلانات لا تظهر عند الطباعة أو حفظ PDF.</p>
+  <p>قد يعرض الموقع إعلانات عبر Google AdSense على الصفحات المجانية. الإعلانات لا تظهر عند الطباعة أو حفظ PDF.</p>
   <h2>لمن هذا الموقع؟</h2>
   <p>للمعلمين وأولياء الأمور والطلاب الذين يحتاجون تمارين فهم مقروء وقواعد جاهزة للطباعة أو الاستخدام دون اتصال بعد التنزيل.</p>
 </article>
@@ -640,6 +763,97 @@ def build_home_and_static() -> None:
             about,
             canonical_path="/about.html",
             breadcrumbs=[("الرئيسية", "index.html"), ("عن الموقع", "")],
+        ),
+    )
+
+    pay_url = paypal_pay_url()
+    pricing = f"""
+<article class="article">
+  <h1>الاشتراك — دفع PayPal فقط</h1>
+  <p>افتح كل قطع الفهم المقروء المدفوعة (٤٠ قطعة إضافية لكل صف) بكلمة مرور واحدة تُرسل إلى بريدك بعد التحويل.</p>
+  <div class="price-box">
+    <p class="price-amount">{PAYPAL_AMOUNT} {PAYPAL_CURRENCY}</p>
+    <p>دفعة واحدة عبر PayPal إلى: <strong>{PAYPAL_EMAIL}</strong></p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="{esc(pay_url)}" rel="noopener">ادفع الآن عبر PayPal</a>
+      <a class="btn btn-secondary" href="request-access.html">دفعت بالفعل — أرسلوا لي كلمة المرور</a>
+      <a class="btn btn-accent" href="unlock.html">فتح المحتوى بكلمة المرور</a>
+    </div>
+  </div>
+  <h2>خطوات الاشتراك</h2>
+  <ol>
+    <li>ادفع عبر زر PayPal أعلاه (أو حوّل يدويًا إلى {PAYPAL_EMAIL}).</li>
+    <li>احفظ رقم العملية من PayPal.</li>
+    <li>افتح صفحة <a href="request-access.html">طلب كلمة المرور</a> وأرسل بريدك + رقم العملية.</li>
+    <li>نرسل لك كلمة المرور بالبريد من ملف محلي واحد (بدون قاعدة بيانات).</li>
+    <li>أدخل الكلمة في <a href="unlock.html">صفحة الفتح</a>.</li>
+  </ol>
+  <p class="print-hint">ملاحظة: لا توجد طرق دفع أخرى حاليًا غير PayPal.</p>
+</article>
+"""
+    write(
+        page_dir / "pricing.html",
+        layout(
+            page_dir,
+            f"الاشتراك ودفع PayPal | {SITE['name']}",
+            f"اشترك في تعليم العربية عبر PayPal فقط على {PAYPAL_EMAIL} واستلم كلمة المرور بالبريد.",
+            pricing,
+            canonical_path="/pricing.html",
+            breadcrumbs=[("الرئيسية", "index.html"), ("الاشتراك", "")],
+        ),
+    )
+
+    unlock_page = f"""
+<article class="article">
+  <h1>فتح المحتوى المدفوع</h1>
+  <p>أدخل كلمة المرور التي وصلتك بالبريد بعد تحويل PayPal.</p>
+  <form id="unlock-form" class="unlock-form" data-next="grades.html">
+    <label for="unlock-password">كلمة المرور</label>
+    <input id="unlock-password" name="password" type="password" required autocomplete="current-password" placeholder="كلمة المرور">
+    <button type="submit" class="btn btn-primary">فتح المحتوى</button>
+    <p id="unlock-message" class="form-msg" role="status"></p>
+  </form>
+  <p>ليس لديك كلمة مرور؟ <a href="pricing.html">ادفع عبر PayPal</a> ثم <a href="request-access.html">اطلب إرسالها لبريدك</a>.</p>
+  <p><button type="button" class="btn btn-secondary" data-logout-premium>نسيان الفتح على هذا المتصفح</button></p>
+</article>
+"""
+    write(
+        page_dir / "unlock.html",
+        layout(
+            page_dir,
+            f"فتح المحتوى | {SITE['name']}",
+            "أدخل كلمة مرور الاشتراك لفتح قطع الفهم المقروء المدفوعة.",
+            unlock_page,
+            canonical_path="/unlock.html",
+            breadcrumbs=[("الرئيسية", "index.html"), ("فتح المحتوى", "")],
+        ),
+    )
+
+    request_page = f"""
+<article class="article">
+  <h1>طلب كلمة المرور بعد دفع PayPal</h1>
+  <p>بعد إتمام التحويل إلى <strong>{PAYPAL_EMAIL}</strong> املأ النموذج. سيُفتح برنامج البريد لديك لإرسال الطلب إلينا، ثم نرسل كلمة المرور إلى بريدك.</p>
+  <form id="access-request-form" class="unlock-form">
+    <label for="req-name">الاسم</label>
+    <input id="req-name" name="name" type="text" required placeholder="اسمك">
+    <label for="req-email">بريدك لاستلام كلمة المرور</label>
+    <input id="req-email" name="email" type="email" required placeholder="you@email.com">
+    <label for="req-txn">رقم عملية PayPal أو ملاحظة التحويل</label>
+    <input id="req-txn" name="txn" type="text" required placeholder="مثال: رقم العملية">
+    <button type="submit" class="btn btn-primary">إرسال الطلب بالبريد</button>
+  </form>
+  <p class="print-hint">للمشرف: بعد استلام الطلب شغّل <code>python3 scripts/send_member_password.py user@email.com</code> لإرسال الكلمة من <code>secrets/member-password.txt</code>.</p>
+</article>
+"""
+    write(
+        page_dir / "request-access.html",
+        layout(
+            page_dir,
+            f"طلب كلمة المرور | {SITE['name']}",
+            "اطلب إرسال كلمة مرور الاشتراك بالبريد بعد تحويل PayPal.",
+            request_page,
+            canonical_path="/request-access.html",
+            breadcrumbs=[("الرئيسية", "index.html"), ("طلب كلمة المرور", "")],
         ),
     )
 
@@ -696,7 +910,17 @@ def main() -> None:
     all_pages: list[str] = []
 
     build_home_and_static()
-    all_pages.extend(["/index.html", "/grades.html", "/about.html", "/sitemap.html"])
+    all_pages.extend(
+        [
+            "/index.html",
+            "/grades.html",
+            "/about.html",
+            "/pricing.html",
+            "/unlock.html",
+            "/request-access.html",
+            "/sitemap.html",
+        ]
+    )
 
     build_grade_indexes()
     for grade in GRADES:
